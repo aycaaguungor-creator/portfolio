@@ -1,0 +1,138 @@
+{
+  "brands": [
+    {
+      "id": "m0",
+      "name": "Menkie",
+      "description": "",
+      "sort": 0
+    },
+    {
+      "id": "m1",
+      "name": "Atlas Trafo",
+      "description": "",
+      "sort": 1
+    },
+    {
+      "id": "m2",
+      "name": "Medikal Burada",
+      "description": "",
+      "sort": 2
+    },
+    {
+      "id": "m3",
+      "name": "Europrotel",
+      "description": "",
+      "sort": 3
+    },
+    {
+      "id": "m4",
+      "name": "Karion",
+      "description": "",
+      "sort": 4
+    },
+    {
+      "id": "m5",
+      "name": "LS Tractor",
+      "description": "",
+      "sort": 5
+    },
+    {
+      "id": "m6",
+      "name": "Hüner Lojistik",
+      "description": "",
+      "sort": 6
+    },
+    {
+      "id": "m7",
+      "name": "Öncü Salça",
+      "description": "",
+      "sort": 7
+    },
+    {
+      "id": "m8",
+      "name": "Luwi",
+      "description": "",
+      "sort": 8
+    },
+    {
+      "id": "m9",
+      "name": "K.F.C. Gıda",
+      "description": "",
+      "sort": 9
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Posterler ve Kolajlar",
+      "description": "Kişisel poster ve kolaj denemelerim.",
+      "sort": 0
+    }
+  ],
+  "works": [
+    {
+      "id": "w05",
+      "project_id": "p1",
+      "title": "Bereket",
+      "category": "Poster",
+      "description": "",
+      "sort": 0,
+      "url": "assets/bereket.png"
+    },
+    {
+      "id": "w09",
+      "project_id": "p1",
+      "title": "Ain’t in LA",
+      "category": "Dijital Kolaj",
+      "description": "",
+      "sort": 1,
+      "url": "assets/aint-in-la.png"
+    },
+    {
+      "id": "w07",
+      "project_id": "p1",
+      "title": "Just a Girl with Ideas",
+      "category": "Poster",
+      "description": "",
+      "sort": 2,
+      "url": "assets/just-a-girl-with-ideas.jpg"
+    },
+    {
+      "id": "w08",
+      "project_id": "p1",
+      "title": "Eighteen / Twenty-two",
+      "category": "Dijital Kolaj",
+      "description": "",
+      "sort": 3,
+      "url": "assets/eighteen-twenty-two.png"
+    },
+    {
+      "id": "w03",
+      "project_id": "p1",
+      "title": "Fear Eats the Soul",
+      "category": "Poster",
+      "description": "",
+      "sort": 4,
+      "url": "assets/fear-eats-the-soul.png"
+    },
+    {
+      "id": "w01",
+      "project_id": "p1",
+      "title": "Eat the Patriarchy",
+      "category": "Dijital Kolaj",
+      "description": "",
+      "sort": 5,
+      "url": "assets/eat-the-patriarchy.png"
+    },
+    {
+      "id": "w02",
+      "project_id": "p1",
+      "title": "Fundamental Human Rights",
+      "category": "Poster",
+      "description": "",
+      "sort": 6,
+      "url": "assets/fundamental-human-rights.png"
+    }
+  ],
+  "settings": {}
+}
