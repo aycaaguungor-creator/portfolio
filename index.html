@@ -1,0 +1,144 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ayça Güngör — Grafik Tasarımcı</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&display=swap" rel="stylesheet">
+<style>
+:root{--l:#C1FD42;--p:#F982FB;--b:#564CF8;--k:#241c63;--w:#fdfaff}
+*{box-sizing:border-box;margin:0}
+body{background:var(--w);color:var(--k);font:400 17px/1.65 'Bricolage Grotesque',sans-serif;overflow-x:hidden}
+a{color:inherit}img{max-width:100%;display:block}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:10px;background:var(--w);position:sticky;top:0;z-index:5;border-bottom:2px solid var(--b)}
+nav a{min-height:44px;display:flex;align-items:center;padding:0 16px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15px;color:var(--b)}
+nav a:hover{background:var(--b);color:#fff}
+.btn,button{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:2px solid var(--b);border-radius:99px;background:var(--b);color:#fff;font:600 15px 'Bricolage Grotesque';text-decoration:none;cursor:pointer;transition:.2s}
+.btn:hover,button:hover{background:var(--l);border-color:var(--l);color:var(--k);transform:translateY(-2px)}
+section{padding:clamp(56px,9vw,112px) max(22px,calc(50% - 560px))}
+h1,h2{font:400 clamp(52px,10vw,124px)/1.06 Anton,sans-serif;text-transform:uppercase;overflow-wrap:anywhere}
+h2{color:var(--b);margin-bottom:32px}
+h3{font:600 clamp(19px,2.2vw,24px)/1.3 'Bricolage Grotesque';letter-spacing:-.01em;margin:10px 0}
+small{font-weight:600;color:var(--b)}
+.el{font-size:19px;font-weight:500;max-width:48ch}
+.kapak{background:var(--b);color:#fff;display:grid;gap:48px;align-items:center;min-height:82vh}
+.kapak h1{color:var(--p);margin:24px 0}.kapak h3{color:var(--l)}.kapak p{max-width:46ch;font-size:18px}
+.foto{border-radius:220px 220px 20px 20px;aspect-ratio:4/5;object-fit:cover;object-position:56% 50%;width:100%;max-width:430px;justify-self:center;border:10px solid var(--p)}
+.stk{display:inline-block;padding:7px 18px;border-radius:99px;background:var(--l);color:var(--k);font-weight:600;font-size:14px;transition:transform .2s}.stk:hover{transform:rotate(-5deg)}
+.bant{background:var(--l);color:var(--b);font:28px/2.4 Anton;white-space:nowrap;overflow:hidden}.bant span{display:inline-block;animation:k 24s linear infinite}@keyframes k{to{transform:translateX(-50%)}}
+.pembe{background:var(--p)}.pembe h2{color:var(--k)}.koyu{background:var(--l)}
+.ed{display:grid;gap:56px;align-items:start}.metin{white-space:pre-line;font-size:18px;line-height:1.8;max-width:60ch}
+.ed .foto{border-color:var(--l);object-position:56% 50%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:28px;margin-top:36px}
+.klasor{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;min-height:150px;margin-top:16px;padding:20px;border-radius:0 18px 18px 18px;background:var(--b);color:#fff;text-decoration:none;font:600 20px/1.25 'Bricolage Grotesque';transition:transform .25s}
+.klasor:before{content:"";position:absolute;left:0;top:-15px;width:46%;height:16px;border-radius:12px 12px 0 0;background:inherit}
+.klasor:nth-child(even){background:var(--p);color:var(--k)}.klasor:hover{transform:translateY(-8px) rotate(-2deg)}
+.klasor img{max-height:80px;object-fit:contain;align-self:flex-start;background:#fff;border-radius:10px;padding:6px}
+.galeri{columns:3 260px;column-gap:28px;margin-top:36px}.galeri>*{break-inside:avoid;margin-bottom:28px}
+.is{padding:12px 12px 18px;background:#fff;color:var(--k);border-radius:20px;box-shadow:0 14px 34px #564cf824}.is img{width:100%;border-radius:12px;cursor:zoom-in}
+dialog{border:0;border-radius:20px;background:var(--w);padding:14px;margin:auto;max-width:95vw}dialog::backdrop{background:#564cf8e6}dialog img{max-height:78vh;margin-top:10px}
+input,textarea,select{width:100%;font:16px 'Bricolage Grotesque';color:var(--k);padding:12px 14px;margin:6px 0;border:2px solid #d9d4ff;border-radius:12px;background:#fff}
+.kart{border:2px solid #d9d4ff;border-radius:16px;padding:16px;margin:14px 0;background:#fff;color:var(--k)}
+footer{padding:28px;text-align:center;background:var(--w);color:var(--b);font-size:14px}
+@media(min-width:800px){.kapak{grid-template-columns:1.25fr .75fr}.ed{grid-template-columns:1.2fr .8fr}}
+@media(max-width:560px){nav a{padding:0 10px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav><a href="#">Ana Sayfa</a><a href="#hakkimda">Hakkımda</a><a href="#markalar">Marka Arşivi</a><a href="#isler">Kişisel İşlerim</a><a href="#iletisim">İletişim</a></nav>
+<main id="m"></main>
+<footer>© Ayça Güngör · <a href="#yonetim">Yönetici girişi</a></footer>
+<dialog id="d"><button onclick="d.close()">Kapat ✕</button><img id="bi" alt=""></dialog>
+<script>
+const KAT=['Sosyal Medya','Post Tasarımları','Story Tasarımları','Banner ve Dijital Kampanyalar','Marka Kimliği','Baskı Tasarımları','Diğer Çalışmalar'];
+const KKAT=['Grafik Tasarım','Deneysel Tipografi','Poster','Dijital Kolaj','Fotoğraf','Görsel Deney','Bağımsız Proje'];
+const VAR={hakkimda:`Merhaba, ben Ayça Güngör.
+
+Yaşar Üniversitesi Yeni Medya ve İletişim bölümünde eğitimime devam ediyorum. Görsel iletişim, grafik tasarım ve dijital içerik üretimiyle ilgileniyorum.
+
+Şu anda İnce Fikirler Reklam Ajansı bünyesinde Grafik Tasarım Stajyeri olarak çalışıyor, farklı sektörlerden markalar için yaratıcı görsel çalışmalar üretiyorum.
+
+Sosyal medya tasarımlarından dijital kampanya görsellerine, baskı çalışmalarından marka kimliği uygulamalarına kadar farklı alanlarda üretimler yapıyorum.
+
+Benim için tasarım yalnızca estetik bir görüntü oluşturmak değil; bir fikri, duyguyu ve karakteri görsel bir dile dönüştürmek.
+
+Tipografiyle oynamayı, farklı görsel dünyaları bir araya getirmeyi, renklerle deney yapmayı ve alışılmışın dışında kompozisyonlar oluşturmayı seviyorum.
+
+Her projede yeni bir şey öğrenmeye ve kendi görsel dilimi geliştirmeye devam ediyorum.`,
+foto1:'foto.jpg',foto2:'foto.jpg',eposta:'aycaa.guungor@gmail.com',instagram:'https://www.instagram.com/aycaguungor',portfolyo_instagram:'https://www.instagram.com/aycha_works',linkedin:'https://www.linkedin.com/in/ayça-güngör-703616311',behance:'https://www.behance.net/ayagngr'};
+let B=[],W=[],P=[],S={...VAR};
+const $=s=>document.querySelector(s),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+function al(x){B=x.brands;W=x.works;P=x.projects;S={...VAR,...x.settings};for(const l of [B,W,P])l.sort((a,b)=>a.sort-b.sort)}
+async function yukle(){
+ try{const r=await fetch('data.json',{cache:'no-store'});if(!r.ok)throw 0;al(await r.json())}
+ catch{B='Menkie,Atlas Trafo,Medikal Burada,Europrotel,Karion,LS Tractor,Hüner Lojistik,Öncü Salça,Luwi,K.F.C. Gıda'.split(',').map((name,i)=>({id:'m'+i,name}))}
+}
+const klasor=(x,t)=>`<a class="klasor" href="#${t}/${x.id}">${x.logo_url?`<img src="${e(x.logo_url)}" alt="">`:'📁'}<span>${e(x.name||x.title)}</span></a>`;
+const isler=l=>l.length?`<div class="galeri">${l.map(w=>`<figure class="is"><img loading="lazy" src="${e(w.url)}" alt="${e(w.title)}" tabindex="0"><h3>${e(w.title)}</h3><small>${e(w.category)}</small><p>${e(w.description)}</p></figure>`).join('')}</div>`:'<p class="el">Bu klasör yakında doluyor ✦</p>';
+const hak=()=>`<section><h2>Tanışalım,<br>Ben Ayça.</h2><div class="ed"><p class="metin">${e(S.hakkimda)}</p><div><img class="foto" src="${e(S.foto2)}" alt="Ayça Güngör"><p style="margin-top:30px">${['Photoshop','Illustrator','Premiere Pro','Figma','Canva','CapCut','Microsoft Office'].map(x=>`<span class="stk" style="margin:5px">${x}</span>`).join('')}</p></div></div></section>`;
+const mar=()=>`<section class="koyu"><h2>Marka<br>Arşivi</h2><p class="el">Bir klasör seç, içine bak ↓</p><div class="grid">${B.map(x=>klasor(x,'marka')).join('')}</div></section>`;
+const kis=()=>`<section class="pembe"><h2>Benim Küçük<br>Görsel Evrenim.</h2><p class="el">poster, kolaj, tipografi, fotoğraf ★</p><div class="grid">${P.map(x=>klasor(x,'proje')).join('')||'<p>İlk deneyler çok yakında.</p>'}</div></section>`;
+const ilet=()=>`<section style="background:var(--b);color:var(--w)"><h2 style="color:var(--l)">Beni Dijitalde<br>Bul.</h2><p style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px">${[['E-posta','mailto:'+S.eposta],['Instagram',S.instagram],['Portfolyo Instagram',S.portfolyo_instagram],['LinkedIn',S.linkedin],['Behance',S.behance]].filter(x=>/^(https:|mailto:)/.test(x[1])).map(x=>`<a class="btn" href="${e(x[1])}" target="_blank" rel="noopener">${x[0]} ↗</a>`).join('')}</p></section>`;
+const ana=()=>`<section class="kapak"><div><span class="stk">★ sayı 01 · İzmir</span><h1>Merhaba,<br>ben Ayça!</h1><h3>Grafik Tasarımcı &amp; Görsel İletişimci</h3><p>Fikirleri görsele, görselleri karaktere dönüştürüyorum. Tipografiyi konuşturuyor, renkleri çarpıştırıyor, her projeye kendi dünyasını kuruyorum.</p></div><img class="foto" src="${e(S.foto1)}" alt="Ayça İstanbul’da bir sokakta"></section><div class="bant"><span>${'DENEYSEL TİPOGRAFİ ✦ EDİTORYAL ✦ DİJİTAL KOLAJ ✦ SANAT YÖNETİMİ ✦ '.repeat(4)}</span></div>`+hak()+mar()+kis()+ilet();
+function ciz(){
+ const [r,id]=location.hash.slice(1).split('/');
+ if(r=='yonetim')return yonetim();
+ if(r=='marka'||r=='proje'){
+  const x=(r=='marka'?B:P).find(a=>a.id==id);if(!x)return location.hash='';
+  const l=W.filter(w=>(r=='marka'?w.brand_id:w.project_id)==id);
+  m.innerHTML=`<section class="pembe"><a class="btn" href="#${r=='marka'?'markalar':'isler'}">← Arşive dön</a>${x.logo_url?`<img src="${e(x.logo_url)}" alt="" style="max-height:110px;margin-top:20px">`:''}<h2>${e(x.name||x.title)}</h2><p class="metin">${e(x.description)}</p></section><section><div id="f">${['Tümü',...new Set(l.map(w=>w.category))].map(k=>`<button>${e(k)}</button> `).join('')}</div><div id="g">${isler(l)}</div></section>`;
+  $('#f').onclick=v=>{const k=v.target.textContent;if(v.target.tagName=='BUTTON')$('#g').innerHTML=isler(k=='Tümü'?l:l.filter(w=>w.category==k))};
+ }else m.innerHTML=({hakkimda:hak,markalar:mar,isler:kis,iletisim:ilet}[r]||ana)();
+ scrollTo(0,0);m.animate([{opacity:0,transform:'translateY(16px)'},{opacity:1,transform:'none'}],350);
+}
+m.addEventListener('click',v=>{if(v.target.matches('.is img')){bi.src=v.target.src;d.showModal()}});
+m.addEventListener('keydown',v=>{if(v.key=='Enter'&&v.target.matches('.is img'))v.target.click()});
+/* YÖNETİM: yazma yetkisini GitHub denetler; anahtar olmadan hiçbir şey değiştirilemez */
+let T=sessionStorage.t||localStorage.t||'',R=localStorage.r||(location.hostname.split('.')[0]+'/'+(location.pathname.split('/')[1]||location.hostname)),hedef='';
+async function gh(p,o={}){const r=await fetch('https://api.github.com/repos/'+R+p,{cache:'no-store',...o,headers:{Authorization:'Bearer '+T,Accept:o.ham?'application/vnd.github.raw+json':'application/vnd.github+json'}});if(!r.ok)throw Error('GitHub '+r.status+': '+(await r.json()).message);return r.json()}
+const post=(p,v,method='POST')=>gh(p,{method,body:JSON.stringify(v)});
+const b64=f=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result.split(',')[1]);r.onerror=no;r.readAsDataURL(f)});
+const oku=async()=>al(await gh('/contents/data.json?ref=main',{ham:1}));
+const gor=u=>/^uploads\//.test(u)?`https://raw.githubusercontent.com/${R}/main/${u}`:u;
+/* Her kaydetme tek bir commit: yeni görseller, silinenler ve data.json birlikte */
+async function yap(is){
+ try{m.style.opacity=.5;m.style.pointerEvents='none';
+  const bas=(await gh('/git/ref/heads/main')).object.sha;await oku();
+  const agac=[],sil=[];
+  const ekle=async f=>{const path='uploads/'+crypto.randomUUID()+'.'+f.name.split('.').pop().toLowerCase();const x=await post('/git/blobs',{content:await b64(f),encoding:'base64'});agac.push({path,mode:'100644',type:'blob',sha:x.sha});return path};
+  await is(ekle,sil);
+  for(const path of sil)if(/^uploads\//.test(path))agac.push({path,mode:'100644',type:'blob',sha:null});
+  agac.push({path:'data.json',mode:'100644',type:'blob',content:JSON.stringify({brands:B,projects:P,works:W,settings:S},null,1)});
+  const t=await post('/git/trees',{base_tree:(await gh('/git/commits/'+bas)).tree.sha,tree:agac});
+  const c=await post('/git/commits',{message:'İçerik güncellendi',tree:t.sha,parents:[bas]});
+  await post('/git/refs/heads/main',{sha:c.sha},'PATCH');
+  await yonetim();alert('Kaydedildi. Herkese açık sitede 1–2 dakika içinde görünür.');
+ }catch(h){alert('Hata: '+h.message);await oku().catch(()=>{})}finally{m.style.opacity=1;m.style.pointerEvents=''}
+}
+async function yonetim(){
+ if(T)try{await oku()}catch(h){alert(h.message);T=''}
+ if(!T){
+  m.innerHTML=`<section style="max-width:460px;margin:auto"><h3>Yönetici girişi</h3><input id="rp" value="${e(R)}" placeholder="kullaniciadi/repo" autocomplete="username"><input id="sf" type="password" placeholder="GitHub erişim anahtarı" autocomplete="current-password"><label><input id="hat" type="checkbox" style="width:auto"> Bu cihazda hatırla</label><br><button id="gir">Giriş yap</button></section>`;
+  gir.onclick=async()=>{R=rp.value.trim();T=sf.value.trim();try{if(!(await gh('')).permissions?.push)throw Error('Yetki yok');await oku();localStorage.r=R;(hat.checked?localStorage:sessionStorage).t=T;yonetim()}catch(h){T='';alert('Giriş başarısız: '+h.message)}};return}
+ const hs=[...B.map(x=>['brand_id:'+x.id,'Marka: '+x.name]),...P.map(x=>['project_id:'+x.id,'Proje: '+x.title])];
+ if(!hs.some(h=>h[0]==hedef))hedef=hs[0]?.[0]||'';
+ const [alan,hid]=hedef.split(':'),kats=alan=='project_id'?KKAT:KAT,l=W.filter(w=>w[alan]==hid);
+ const sec=(k,v)=>k.map(x=>`<option ${x==v?'selected':''}>${x}</option>`).join('');
+ const kayit=(t,x,ad)=>`<details class="kart" data-t="${t}" data-id="${x.id||''}"><summary>${x.id?e(x[ad]):'+ Yeni '+(t=='brands'?'marka':'proje')+' ekle'}</summary><input name="${ad}" value="${e(x[ad])}" placeholder="Ad"><textarea name="description" placeholder="Açıklama">${e(x.description)}</textarea><label>Logo / kapak<input type="file" accept="image/*"></label><input name="sort" type="number" value="${x.sort||0}" title="Sıra"><button data-a="kaydet">Kaydet</button> ${x.id?'<button data-a="sil">Sil</button>':''}</details>`;
+ m.innerHTML=`<section><button id="cik">Çıkış</button><h3>Marka Yönetimi</h3>${[{},...B].map(x=>kayit('brands',x,'name')).join('')}<h3>Kişisel Projeler</h3>${[{},...P].map(x=>kayit('projects',x,'title')).join('')}
+ <h3>Tasarım Yönetimi</h3><select id="hs">${hs.map(h=>`<option value="${h[0]}" ${h[0]==hedef?'selected':''}>${e(h[1])}</option>`).join('')}</select><select id="kt">${sec(kats)}</select><label>PNG seç (birden fazla olabilir)<input id="ds" type="file" multiple accept="image/png,image/jpeg"></label><button id="yk">Yükle ve yayınla</button>
+ ${l.map((w,i)=>`<div class="kart" data-i="${i}"><img src="${e(gor(w.url))}" alt="" style="max-height:120px"><input name="title" value="${e(w.title)}" placeholder="Başlık"><select name="category">${sec(kats,w.category)}</select><textarea name="description" placeholder="Açıklama">${e(w.description)}</textarea><button data-a="w">Kaydet</button> <button data-a="up">↑</button> <button data-a="dn">↓</button> <button data-a="ws">Sil</button></div>`).join('')}
+ <h3>Genel Site Ayarları</h3><div id="ay">${Object.keys(VAR).map(k=>k=='hakkimda'?`<label>Hakkımda<textarea name="${k}" rows="12">${e(S[k])}</textarea></label>`:k.startsWith('foto')?`<label>${k=='foto1'?'Ana sayfa':'Hakkımda'} fotoğrafı<input type="file" name="${k}" accept="image/*"></label>`:`<label>${k}<input name="${k}" value="${e(S[k])}"></label>`).join('')}<button id="ak">Ayarları kaydet</button></div></section>`;
+ cik.onclick=()=>{T='';delete localStorage.t;delete sessionStorage.t;yonetim()};
+ $('#hs').onchange=v=>{hedef=v.target.value;yonetim()};
+ yk.onclick=()=>{const fs=[...ds.files],k=kt.value;if(!fs.length||!hedef)return alert('Marka ve dosya seç');yap(async ekle=>{let n=Math.max(0,...l.map(w=>w.sort));for(const f of fs){const url=await ekle(f);W.push({id:crypto.randomUUID(),[alan]:hid,category:k,title:f.name.replace(/\.\w+$/,''),description:'',sort:++n,url})}})};
+ ak.onclick=()=>{const g=[...ay.querySelectorAll('[name]')].map(i=>[i.name,i.type=='file'?i.files[0]:i.value.trim()]);yap(async ekle=>{for(const [k,v] of g)if(k.startsWith('foto')){if(v)S[k]=await ekle(v)}else S[k]=v})};
+ m.querySelectorAll('[data-a]').forEach(btn=>btn.onclick=()=>{const k=btn.closest('.kart'),a=btn.dataset.a,{t,id,i}=k.dataset;
+  if((a=='sil'||a=='ws')&&!confirm('Silinsin mi?'))return;
+  const o=Object.fromEntries([...k.querySelectorAll('[name]')].map(x=>[x.name,x.name=='sort'?+x.value:x.value])),f=k.querySelector('[type=file]')?.files[0],wid=l[i]?.id;
+  if(a=='kaydet'&&!(o.name||o.title))return alert('Ad gerekli');
+  yap(async(ekle,sil)=>{const L=t=='brands'?B:P;
+   if(a=='kaydet'){let x=L.find(y=>y.id==id);if(!x)L.push(x={id:crypto.randomUUID()});Object.assign(x,o);if(f)x.logo_url=await ekle(f)}
+   else if(a=='sil'){const key=t=='brands'?'brand_id':'project_id';sil.push(...W.filter(w=>w[key]==id).map(w=>w.url));W=W.filter(w=>w[key]!=id);if(t=='brands')B=B.filter(y=>y.id!=id);else P=P.filter(y=>y.id!=id)}
+   else if(a=='w')Object.assign(W.find(w=>w.id==wid),o);
+   else if(a=='ws'){sil.push(W.find(w=>w.id==wid).url);W=W.filter(w=>w.id!=wid)}
+   else{const n=W.filter(w=>w[alan]==hid),j=n.findIndex(w=>w.id==wid),h=j+(a=='up'?-1:1);if(!n[h])return;[n[j],n[h]]=[n[h],n[j]];n.forEach((w,s)=>w.sort=s)}
+  })});
+}
+onhashchange=ciz;
+yukle().then(ciz).catch(h=>m.innerHTML=`<section><h3>İçerik yüklenemedi.</h3><p>${e(h.message)}</p></section>`);
+</script></body></html>
