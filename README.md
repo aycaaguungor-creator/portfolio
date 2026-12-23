@@ -1,21 +1,17 @@
 # Ayça Güngör — Benim Görsel Dünyam
 
-Türkçe, responsive kişisel tasarım portfolyosu. GitHub Pages üzerinde statik olarak yayınlanabilir.
+GitHub Pages üzerinde yayınlanabilen statik portfolyo sitesi.
 
-## GitHub Pages'e yükleme
-1. GitHub'da yeni bir repository oluştur (ör. `ayca-portfolio`).
-2. Bu klasörün **içindeki tüm dosya ve `assets` klasörünü** repository'nin ana dizinine yükle. `index.html`, `style.css`, `app.js`, `data.json` aynı seviyede olmalı.
-3. Repository → **Settings → Pages** bölümüne gir.
-4. **Deploy from a branch** seç; Branch `main`, Folder `/ (root)` olsun ve Save'e bas.
-5. Birkaç dakika sonra `https://KULLANICIADIN.github.io/ayca-portfolio/` adresinde yayınlanır.
+## Yayına alma
+1. Bu klasörün içindeki `index.html`, `style.css`, `app.js`, `README.md` ve `assets/` klasörünü GitHub repository ana dizinine yükleyin.
+2. GitHub → Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save.
+3. Birkaç dakika sonra GitHub Pages adresinizden açılır.
 
-## Görseller ve netlik
-- Görseller `assets/` klasöründe, orijinal dosyaların yüksek çözünürlüklü kopyalarıdır.
-- Görsellere tıklayınca büyük görüntü açılır. Fotoğraflar `object-fit: cover` ile kadraja alınır; lightbox'ta tam görsel oranı korunur.
-- Kendi görsellerini eklerken dosyayı `assets/` içine koyup `data.json` içindeki ilgili `url` alanını `./assets/dosya-adi.jpg` olarak güncelle.
+## İçerik güncelleme
+- Görseller `assets/` klasöründe.
+- Yeni kişisel çalışma eklemek için `index.html` içindeki `.work-grid` alanına yeni bir `.work-card` ekleyin; görseli `assets/` klasörüne koyun.
+- Marka adları ve gerçek logolar geldiğinde zarflar ilgili marka içerikleriyle güncellenecek. Şu an marka kartları açılan bilgi penceresi olarak çalışır; örnek/uydurma müşteri işi göstermez.
+- İletişim bölümündeki örnek e-posta ve sosyal medya bağlantılarını gerçek bağlantılarla değiştirin.
 
-## Marka arşivini güncelleme
-Marka adları `data.json` içindeki `brands` dizisinde bulunur. Yeni marka eklemek için benzersiz `id`, `name`, `description` ve `sort` alanlarıyla yeni bir nesne ekle. Markaya ait işlerde `brand_id` alanını o markanın `id` değeriyle eşleştir.
-
-## Önemli: Yönetim paneli
-Bu sürüm, herkese açık portfolyo arayüzüdür. Güvenli, giriş korumalı ve siteden dosya yükleyebilen yönetim paneli henüz etkinleştirilmemiştir. GitHub Pages statik barındırma sunduğu için güvenli panelin Supabase Auth + Storage + Row Level Security ile ayrıca bağlanması gerekir. Supabase anahtarlarını veya GitHub erişim token'larını HTML/JavaScript içine koyma.
+## Not
+Bu sürüm yalnızca GitHub Pages kullanır. Güvenli girişli, siteden görsel yüklemeli bir yönetim paneli içermez.
